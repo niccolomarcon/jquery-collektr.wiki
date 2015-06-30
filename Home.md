@@ -6,6 +6,6 @@
 * [Built-in helpers](https://github.com/niccolomarcon/jquery-collektr/wiki/Built-in-helpers)
 
 ### How-Tos
-* Contain the plugin
-* Make a custom template
-* Power your template with custom helpers
+* [Contain the plugin](https://github.com/niccolomarcon/jquery-collektr/wiki/Contain-the-plugin)
+* Make a [custom template](https://github.com/niccolomarcon/jquery-collektr/wiki/Custom-template)
+* Power your template with [custom helpers](https://github.com/niccolomarcon/jquery-collektr/wiki/Custom-helpers)
