@@ -1,5 +1,3 @@
-# Options
-
 This is the list of options(and their function) of the plugin. They are divided in three categories:
 * _Main_ or fundamental options. If you do not se this options the plugin will not be able to load the content of your board
 * _Customization_ options allow to change some properties of the plugin
