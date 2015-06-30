@@ -2,7 +2,7 @@
 
 ### APIs
 * [Options](https://github.com/niccolomarcon/jquery-collektr/wiki/Options)
-* Card properties for [Handlebars.js](https://github.com/wycats/handlebars.js/)
+* [Card's properties](https://github.com/niccolomarcon/jquery-collektr/wiki/Card's-properties) for [Handlebars.js](https://github.com/wycats/handlebars.js/)
 * Built-in Handlebars helpers
 
 ### How-Tos
