@@ -10,7 +10,7 @@ First you have to create a template in a separate page. Here is the boilerplate:
   </div>
 {{/each}}
 ```
-Inside that div you can do whatever you want to render the [card's properties](https://github.com/niccolomarcon/jquery-collektr/wiki/Card's-properties) that you have chosen to show. **DO NOT** change the classes of the div.
+Inside that div you can do whatever you want to render the [card's properties](https://github.com/niccolomarcon/jquery-collektr/wiki/Card's-properties) that you have chosen to show. **DO NOT** change the classes of the div, they are used by masonry. If you delete them masonry will not render you cards.
 
 After you have designed your card, write in the ```templateURL``` option the path of your template
 ```javascript
