@@ -13,6 +13,7 @@ This is the list of options(and their function) of the plugin. They are divided 
 * ```fullScreen: boolean //default is true``` If you do not want to allow the plugin to use all the page you need to turn this option false. Look [here](#contain-the-plugin) to learn how to do this properly.
 * ```range: int_array //default is [0, 29]``` The range of cards the plugin will load the first time. Because of the way [Endless Scroll](https://github.com/fredwu/jquery-endless-scroll) works this range should be big enough to make the page(or the div) scrollable
 * ```offset: integer //default is 20``` The number of cards the plugin has to load every time the user scrolls till the end of the page
+* ```noScroll: boolean //default is false```Set this to true if you want to disable the infinity scroll.
 * ```callback: function //default is null``` The function called after every fetch of data
 
 ### Template
